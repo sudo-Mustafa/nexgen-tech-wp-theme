@@ -1,0 +1,152 @@
+# NEXGEN Tech WordPress Theme - Translation Template
+# Copyright (C) 2025 NEXGEN Tech
+# This file is distributed under the MIT License.
+#
+# To translate:
+# 1. Copy this file to: nexgen-tech-{locale}.po  (e.g. nexgen-tech-fr_FR.po)
+# 2. Translate all msgstr "" values
+# 3. Compile to .mo with: msgfmt nexgen-tech-fr_FR.po -o nexgen-tech-fr_FR.mo
+# 4. Place both files in this /languages/ folder
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: NEXGEN Tech 1.0\n"
+"Report-Msgid-Bugs-To: hello@nexgen.tech\n"
+"POT-Creation-Date: 2025-01-01 00:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: NEXGEN Tech Theme\n"
+"X-Domain: nexgen-tech\n"
+
+msgid "Primary Navigation"
+msgstr ""
+
+msgid "Footer Navigation"
+msgstr ""
+
+msgid "Footer Widgets"
+msgstr ""
+
+msgid "Widgets appear in the footer of the NEXGEN theme."
+msgstr ""
+
+msgid "Contact Information"
+msgstr ""
+
+msgid "Displayed in the footer contact section."
+msgstr ""
+
+msgid "Email Address"
+msgstr ""
+
+msgid "Phone Number"
+msgstr ""
+
+msgid "City / Location"
+msgstr ""
+
+msgid "Business Hours"
+msgstr ""
+
+msgid "Social Media Links"
+msgstr ""
+
+msgid "LinkedIn URL"
+msgstr ""
+
+msgid "Twitter/X URL"
+msgstr ""
+
+msgid "Instagram URL"
+msgstr ""
+
+msgid "GitHub URL"
+msgstr ""
+
+msgid "Brand Colors"
+msgstr ""
+
+msgid "Accent Color (Cyan)"
+msgstr ""
+
+msgid "Secondary Color (Blue)"
+msgstr ""
+
+msgid "Homepage Stats"
+msgstr ""
+
+msgid "The four numbers shown in the stats strip on the homepage."
+msgstr ""
+
+msgid "Projects Stat (e.g. \"50+\")"
+msgstr ""
+
+msgid "Founders Stat (e.g. \"3\")"
+msgstr ""
+
+msgid "Satisfaction Stat (e.g. \"100%\")"
+msgstr ""
+
+msgid "Services Stat (e.g. \"6\")"
+msgstr ""
+
+msgid "Homepage Hero"
+msgstr ""
+
+msgid "Hero Badge Text"
+msgstr ""
+
+msgid "Primary CTA Button Text"
+msgstr ""
+
+msgid "Add New Project"
+msgstr ""
+
+msgid "No projects found"
+msgstr ""
+
+msgid "Add New Member"
+msgstr ""
+
+msgid "No team members found"
+msgstr ""
+
+msgid "No Comments"
+msgstr ""
+
+msgid "1 Comment"
+msgstr ""
+
+msgid "% Comments"
+msgstr ""
+
+msgid "Written by"
+msgstr ""
+
+msgid "← Previous"
+msgstr ""
+
+msgid "Next →"
+msgstr ""
+
+msgid "Search Results"
+msgstr ""
+
+msgid "No Results"
+msgstr ""
+
+msgid "Nothing matched"
+msgstr ""
+
+msgid "Leave a Comment"
+msgstr ""
+
+msgid "Reply to %s"
+msgstr ""
+
+msgid "Cancel Reply"
+msgstr ""
+
+msgid "Post Comment"
+msgstr ""

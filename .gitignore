@@ -1,0 +1,92 @@
+# ─── OS & Editor ─────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# JetBrains IDEs (PhpStorm, WebStorm, etc.)
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# VSCode
+.vscode/
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Vim / Emacs
+*.swp
+*.swo
+*~
+\#*\#
+.\#*
+
+# ─── Node / npm ──────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp
+.pnp.js
+package-lock.json
+yarn.lock
+.npmrc
+
+# ─── Build Outputs ───────────────────────────────────────
+dist/
+build/
+*.min.js
+*.min.css
+# (Uncomment if you have a build step that generates these)
+
+# ─── PHP / WordPress ─────────────────────────────────────
+# Ignore WordPress core (if this repo is nested inside a WP install)
+/wp-admin/
+/wp-includes/
+/wp-content/plugins/
+/wp-content/uploads/
+/wp-content/cache/
+wp-config.php
+wp-config-sample.php
+*.log
+debug.log
+
+# ─── Environment & Secrets ───────────────────────────────
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.cert
+
+# ─── Cache & Temp ────────────────────────────────────────
+.cache/
+.tmp/
+*.tmp
+*.bak
+*.orig
+*.rej
+
+# ─── Testing ─────────────────────────────────────────────
+/vendor/
+composer.lock
+coverage/
+.phpunit.result.cache
+
+# ─── Compiled Language Files ─────────────────────────────
+languages/*.mo
+# Note: Keep .po source files; .mo files are compiled and can be regenerated
+
+# ─── Zip Archives ────────────────────────────────────────
+*.zip
+*.tar.gz
+*.rar
